@@ -1,0 +1,241 @@
+/*body {
+  background-color: #d60707;
+  color: #99df17;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+
+
+
+
+
+.right-side {
+  flex: 1; 
+  background-color: #b4d425;
+  padding: 20px;
+  height: 100vh;
+  position: sticky;
+  top: 0; 
+  overflow-y: auto;
+}
+
+.right-side h2 {
+  color: #ff5050;
+  border-bottom: 2px solid #ff5050;
+  padding-bottom: 10px;
+}
+
+.right-side ul {
+  list-style: none;
+  padding: 0;
+}
+
+.right-side li {
+  margin: 15px 0;
+}
+
+.right-side a {
+  color: white;
+  text-decoration: none;
+}
+
+.right-side a:hover {
+  color: #ff5050;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+header {
+  text-align: center;
+  font-size: 28px;
+  padding: 20px;
+  background-color: #3f0e8d;
+  color: crimson;
+}
+
+h2 {
+  margin-left: 20px;
+  color: #ff4444;
+}
+
+.Drama-row {
+  margin-bottom: 40px;
+}
+
+.Gallery {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 0 20px;
+}
+
+.Gallery img {
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.Gallery img:hover {
+  transform: scale(1.1);
+}
+.Gallery3 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.Gallery3 img {
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.Gallery3 img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}*/
+
+
+
+
+body {
+  background-color: red;
+  color: #e62121;
+text-color: blue;
+
+
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  font-size: 28px;
+  padding: 20px;
+  background-color: blue;
+  color: red;
+}
+
+.main-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 20px;
+}
+
+.left-side {
+  width: 55%;
+  padding: 20px;
+}
+
+.right-side {
+  width: 55%;
+  background-color: #110770;
+  padding: 20px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+}
+
+.right-side h2 {
+  color: #1613c7;
+  border-bottom: 2px solid #1215aa;
+  padding-bottom: 10px;
+}
+
+.right-side ul {
+  list-style: none;
+  padding: 0;
+}
+
+.right-side li {
+  margin: 15px 0;
+}
+
+.right-side a {
+  color: rgb(238, 33, 33);
+  text-decoration: none;
+}
+
+.right-side a:hover {
+  color: #ff5050;
+}
+
+h2 {
+  color: #d32323;
+  margin-left: 20px;
+}
+
+.Drama-row {
+  margin-bottom: 40px;
+}
+
+.Gallery {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 0 20px;
+}
+
+.Gallery img {
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.Gallery img:hover {
+  transform: scale(1.1);
+}
+
+.drama-list {
+  position: absolute;     
+  top: 100px;             
+  right: 40px;            
+  background-color: rgb(229, 233, 18);
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+.drama-list h2 {
+  color: rgb(236, 43, 43);
+  background-color: rgb(53, 25, 214);          
+  font-size: 24px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  display: inline-block;      
+  margin-bottom: 15px;
+}
+
+.drama-list hr {
+  border: 1px solid red;
+  margin-bottom: 10px;
+}
+
+.drama-list p {
+  color: rgb(54, 25, 160);
+  font-weight: bold;
+  margin: 5px 0;
+}

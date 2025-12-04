@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aliceblue;
+    font-size: bold;
+}
+.hero{
+   
+    color: blue;
+    font-weight="bold";
+    background-color: antiquewhite;
+
+}
+.navbar{
+    display: flex;
+    top: 0;
+    width: 100%;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+
+}
+.navbar .logo{
+ font-size: 20px;
+ color: blue;
+
+
+
+}
+.navbar nav a{
+    margin-left: 25px;
+    text-decoration: none;
+    color:aqua;
+    font-weight: 500;
+}

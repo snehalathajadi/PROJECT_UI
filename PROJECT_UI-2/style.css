@@ -1,0 +1,36 @@
+ 
+ body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e6f2ff; /* light blue like Doraemon */
+}
+
+header {
+ 
+  color: red;
+  text-align: center;
+  padding: 20px;
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+section {
+  padding: 20px;
+  line-height: 1.6;
+  font-size: 18px;
+  text-align: justify;
+}
+
+.x {
+ 
+  font-weight: bold;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  background-image: url('https://cdn.magicdecor.in/com/2024/04/04150935/Doraemon-Wallpaper-for-Wall-M.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}

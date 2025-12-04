@@ -1,0 +1,598 @@
+/*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.5s ease;
+    scroll-behavior: smooth;
+}
+
+header{
+    background-color: rgb(128, 98, 236);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    /*position: fixed;
+    top: 0;
+    width: 100%;
+}
+.menu{
+display: flex;
+align-items: center;
+list-style: none;
+gap: 20px;
+}
+
+.menu a{
+   text-decoration: none;
+    color : white;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.logo {
+    font-size: 48px;
+    color: transparent;
+    background-image: linear-gradient(to right,rgb(224, 154, 23) ,rgb(21, 21, 207));
+    background-size: 60% 60%;
+    background-clip: text;
+    font-weight: bolder;
+    animation: gradient-animation 1s ease alternate alternate infinite;
+
+
+.menu a:hover{
+    color: rgb(251, 255, 0);
+}
+   
+}
+li:hover{
+    transform: translateY(-5px) ;
+   
+
+}
+main{
+    margin: 20px auto;
+    max-width: 1280px;
+}
+#hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 100px 0px;
+}
+.left-hero{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+    .right-hero>img{
+    object-fit: cover;
+    height: 300%;
+    width: 300px;
+}
+    
+    .left-hero>2{
+        font-size: 32px;
+    }
+
+    .left-hero>h2>span{
+        font-size: 48px;
+    }
+
+
+.left-hero>p{
+    font-size:18px;
+    color: gray;
+    text-align: justify;
+}
+
+ .buttons{
+    display: flex;gap: 20px;
+
+
+ }
+ .buttons>button{
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 24px;
+
+ }
+ .button>button:nth-child(1){
+    background-color: black;color: white;
+
+ }
+ .button>button:nth-child(1)>a{
+    color: white;
+
+ }
+ .buttons>button:nth-child(2)
+{
+    background-color: white;color: black;border:1px solid black;
+}
+button a{
+    text-decoration:none;
+}
+
+.section-title{
+    text-align:center;
+    margin: 20px auto;
+    font-size: 32px;
+    border: 1px solid ;
+    text-decoration: 5px wavy #54A6C7 undreline;
+}
+#skills{
+    display: flex;
+    gap: 50px;
+
+}
+#skills>div{
+    padding: 20px;
+    box-shadow: 5px 5px gray;
+    border-radius:20px ;
+    display:flex;
+    flex-direction: column ;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#skills>div:hover{
+    box-shadow: 10px 10px 50px rgb(33, 35, 133);
+}
+progress{
+    accent-color: #6d54c7;
+}
+#about{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: 20px;
+}
+
+.about-left img{
+    flex: 0 0 auto;
+    border-radius: 50%;
+    max-width: 250px;
+    height: auto;
+
+
+}
+.about-right{
+    flex: 1;
+    font-size: 15px;
+    text-align: left;
+
+}
+#Projects{
+    display: gird;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.Project{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+    box-shadow: 5px 5px gray;
+    border-radius: 20px;
+
+}
+.project>img{
+    height: 20%;
+    width: 20%;
+    object-fit: contain;
+}
+.project button{
+    background-color: black; color: white; padding: 10px 20px;
+    border-radius: 20px;
+}
+.project a{
+    color: white;
+    
+}
+#contact{
+    padding: 20px;
+    display: flex-direction;
+    column: justify-center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 20px;
+    box-shadow: 5px 5px gray;
+    font-size: 32px;
+}
+#contact a{
+    color: black;
+
+}
+#contact a:hover{
+    color: #54A6C7;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes gradient-animation{
+    0%{
+        background-position: 00% 50%;
+    }
+    50%{
+        background-position: 50% 50%;
+    }
+    100%{
+        background-position: 100% 100%;
+    }
+}
+
+@media (max-width:576px)
+{
+    header{
+        flex-direction: column;
+        position: static;
+    }
+    .logo{
+        font-size: 24px;
+    }
+@media(min-width: 576px) and (max-width:768px) 
+{
+    header{
+        flex-direction: column;
+    }
+    .logo{
+        font-size: 32px;
+    }
+    .menu a{
+        font-size: 16px;
+    }
+
+}
+    @media (min-width:769px) and (max-width:998px)/* tablets */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ========== GLOBAL RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.5s ease;
+  scroll-behavior: smooth;
+}
+
+/* ========== HEADER ========== */
+header {
+  background-color: rgb(128, 98, 236);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  /* position: fixed;
+  top: 0;
+  width: 100%; */
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.logo {
+  font-size: 48px;
+  color: transparent;
+  background-image: linear-gradient(to right, rgb(224, 154, 23), rgb(21, 21, 207));
+  background-size: 60% 60%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  font-weight: bolder;
+  animation: gradient-animation 1s ease alternate infinite;
+}
+
+.menu a:hover {
+  color: rgb(251, 255, 0);
+}
+
+li:hover {
+  transform: translateY(-5px);
+}
+
+/* ========== MAIN SECTION ========== */
+main {
+  margin: 20px auto;
+  max-width: 1280px;
+}
+
+/* ========== HERO SECTION ========== */
+#hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 100px 0px;
+}
+
+.left-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.right-hero > img {
+  object-fit: cover;
+  height: 300px;
+  width: 300px;
+}
+
+.left-hero h2 {
+  font-size: 32px;
+}
+
+.left-hero h2 span {
+  font-size: 48px;
+}
+
+.left-hero p {
+  font-size: 18px;
+  color: gray;
+  text-align: justify;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 24px;
+}
+
+.buttons button:nth-child(1) {
+  background-color: black;
+  color: white;
+}
+
+.buttons button:nth-child(2) {
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+}
+
+button a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ========== SECTION TITLE ========== */
+.section-title {
+  text-align: center;
+  margin: 20px auto;
+  font-size: 32px;
+  border-bottom: 3px wavy #54A6C7;
+}
+
+/* ========== SKILLS SECTION ========== */
+#skills {
+  display: flex;
+  gap: 50px;
+}
+
+#skills > div {
+  padding: 20px;
+  box-shadow: 5px 5px gray;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+#skills > div:hover {
+  box-shadow: 10px 10px 50px rgb(33, 35, 133);
+}
+
+progress {
+  accent-color: #6d54c7;
+}
+
+/* ========== ABOUT SECTION ========== */
+#about {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 20px;
+}
+
+.about-left img {
+  flex: 0 0 auto;
+  border-radius: 50%;
+  max-width: 250px;
+  height: auto;
+}
+
+.about-right {
+  flex: 1;
+  font-size: 15px;
+  text-align: left;
+}
+
+/* ========== PROJECTS SECTION ========== */
+#Projects {
+  display: grid; /* fixed spelling: "gird" → "grid" */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 5px 5px gray;
+  border-radius: 20px;
+}
+
+.project img {
+  height: 200px;
+  width: 200px;
+  object-fit: contain;
+}
+
+.project button {
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+.project a {
+  color: white;
+  text-decoration: none;
+}
+
+/* ========== CONTACT SECTION ========== */
+#contact {
+  padding: 20px;
+  display: flex;
+  flex-direction: column; /* fixed syntax */
+  justify-content: center; /* fixed syntax */
+  align-items: center;
+  gap: 20px;
+  border-radius: 20px;
+  box-shadow: 5px 5px gray;
+  font-size: 32px;
+}
+
+#contact a {
+  color: black;
+}
+
+#contact a:hover {
+  color: #54A6C7;
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 50% 50%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Mobile screens */
+@media (max-width: 576px) {
+  header {
+    flex-direction: column;
+    position: static;
+  }
+  .logo {
+    font-size: 24px;
+  }
+  .menu a {
+    font-size: 16px;
+  }
+  #hero {
+    flex-direction: column;
+  }
+}
+
+/* Landscape mobile (576px–768px) */
+@media (min-width: 576px) and (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+  .logo {
+    font-size: 32px;
+  }
+  .menu a {
+    font-size: 18px;
+  }
+}
+
+/* Tablets (769px–998px) */
+@media (min-width: 769px) and (max-width: 998px) {
+  header {
+    flex-direction: column;
+  }
+}

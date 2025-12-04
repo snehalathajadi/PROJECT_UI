@@ -1,0 +1,28 @@
+nav{
+    position: sticky;
+    top: 0;
+    background-color: blue;
+    z-index: 1000;
+    width: 100%;
+    
+}
+.navbar{
+    list-style: none;
+    margin: 25px;
+    padding: 25px;
+    display: flex;
+    justify-content: flex-start;
+    background-color: blue;
+
+}
+.navbar li a{
+     display: inline;
+     color: white;
+     padding: 25px 35px;
+     text-decoration:none;
+     font-weight:bold;
+     transition:background-color 0.3s; 
+}
+.navbar li a:hover{
+    background-color:rgb(176, 176, 187); 
+}

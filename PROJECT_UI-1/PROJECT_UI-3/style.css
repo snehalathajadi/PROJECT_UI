@@ -1,0 +1,72 @@
+p.one {
+    color: blue;
+    border: 3px dashed #d8cbc2;
+    background-color: #e6f0ff;
+    padding: 15px;
+    margin: 20px;
+}
+p.two {
+    color: yellow;
+    border: 3px dashed yellow;
+   background-color:rgb(235, 235, 137);
+   padding: 15px;
+   margin: 20px;
+    
+}
+p.three {
+    color: white;
+    border: 4px dashed #1b1816;
+    background-color: rgb(19, 11, 11);
+    padding: 10px;
+    margin: 20px;
+}
+p.four {
+    border: 4px dashed #aca39d;
+    padding: 10px;
+}
+p.five {
+    border: 4px dashed #e4e1df;
+    padding: 10px;
+}
+p.six {
+    border: 4px dashed #e6dcd5;
+    padding: 10px;
+}
+p.seven{
+    border: 4px dashed #e6dcd5;
+    padding: 10px;
+}
+
+p.eight {
+    border: 4px dashed #e6dcd5;
+    padding: 10px;
+}
+
+p.nine {
+    border: 4px dashed #e6dcd5;
+    padding: 10px;
+}
+
+p.ten {
+    border: 4px dashed #e6dcd5;
+    padding: 10px;
+}
+
+p.eleven {
+    border: 4px dashed #e6dcd5;
+    padding: 10px;
+}
+p.twelve { 
+    border: 4px dashed #e6dcd5;
+    padding: 10px; 
+}
+p.thirteen {
+    border: 4px dashed #e6dcd5;
+    padding: 10px;
+}
+p.fourteen {
+    border: 4px dashed #e6dcd5;
+    padding: 10px;
+}
+
+

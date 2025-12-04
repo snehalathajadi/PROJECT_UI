@@ -1,0 +1,93 @@
+/*.box{
+    height: 100px;
+    width:100px;
+    background-color: orangered;
+    margin: 10px;
+    color: white;
+    font-size: 100px;
+    display: inline-block;
+}*/
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    margin-top: 10px;
+    color: wheat;
+    font-size: 48;
+    display: inline-block;
+}
+.parent{
+    height: 550px;
+    width: 1300px;
+    border: 2px silid red;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: center;
+  align-items: center;
+  justify-content: space-around;
+  gap:"10px";
+
+ 
+
+
+.child{
+    width: 100px;
+    height: 100px;
+}
+
+#child1{
+   background-color: rgb(189, 129, 40);
+}
+#child2{
+    background-color: rgb(90, 72, 21);
+   
+}
+#child3{
+    background-color: rgb(182, 29, 149);
+    
+}
+#child4{
+    background-color: rgb(126, 177, 31);
+}
+#child5{
+    background-color: rgb(73, 23, 155);  
+}
+#child6{
+    background-color: rgb(126, 177, 31);
+}
+#child7{
+    background-color: rgb(38, 104, 90);
+}
+
+#child8{
+    background-color: rgb(53, 10, 36);
+    
+}
+#child9{
+    background-color: rgb(184, 127, 161);
+    
+}
+
+#child10{
+    background-color: rgb(223, 23, 143);
+    
+}
+
+#child11{
+    background-color: rgb(192, 81, 147);
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

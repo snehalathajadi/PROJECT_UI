@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semantic Flexbox Layout — Example</title>
+  <meta name="description" content="Example webpage using HTML5 semantic tags and Flexbox for layout and alignment.">
+  <style>
+    /* Reset & base */
+    *{box-sizing:border-box}
+    :root{
+      --accent:#0b74de;
+      --muted:#666;
+      --bg:#f7f9fc;
+      --card:#fff;
+      --gap:1rem;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    html,body{height:100%;margin:0;background:var(--bg);color:#222}
+    a{color:var(--accent);text-decoration:none}
+    a:focus{outline:3px solid rgba(11,116,222,.25)}
+
+    /* Skip link */
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;padding:.5rem 1rem;background:#000;color:#fff;border-radius:4px}
+
+    /* Page wrapper */
+    .site{display:flex;flex-direction:column;min-height:100vh}
+
+    /* Header */
+    header.site-header{background:linear-gradient(90deg,var(--card),#eaf3ff);padding:1rem 1.25rem;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+    .header-inner{display:flex;align-items:center;gap:var(--gap);max-width:1100px;margin:0 auto;width:100%}
+    .brand{display:flex;align-items:center;gap:.75rem}
+    .logo{width:44px;height:44px;background:var(--accent);border-radius:8px;display:inline-grid;place-items:center;color:#fff;font-weight:700}
+    nav.main-nav{margin-left:auto}
+    nav.main-nav ul{display:flex;gap:1rem;list-style:none;padding:0;margin:0}
+    nav.main-nav a{padding:.5rem .6rem;border-radius:6px}
+    nav.main-nav a:hover{background:rgba(11,116,222,.06)}
+
+    /* Hero */
+    .hero{max-width:1100px;margin:1rem auto;padding:1rem;width:100%}
+    .hero-inner{display:flex;flex-direction:row;gap:1rem;align-items:center}
+    .hero-content{flex:1}
+    .hero-cta{margin-top:.75rem}
+
+    /* Main layout: content + aside */
+    main.site-main{flex:1;max-width:1100px;margin:0 auto;padding:1rem;width:100%}
+    .layout{display:flex;gap:1rem;align-items:flex-start}
+    .content{flex:2;display:flex;flex-direction:column;gap:1rem}
+    .aside{flex:1;min-width:220px}
+
+    /* Articles/cards */
+    article.card{background:var(--card);padding:1rem;border-radius:10px;box-shadow:0 2px 8px rgba(20,30,50,.04)}
+    .cards{display:flex;flex-wrap:wrap;gap:1rem}
+    .cards .card{flex:1 1 calc(50% - .5rem);min-width:220px}
+
+    /* Section headings */
+    h1,h2,h3{margin:.2rem 0}
+    p{margin:.45rem 0;color:var(--muted)}
+
+    /* Footer */
+    footer.site-footer{background:#071232;color:#fff;padding:1rem;margin-top:1rem}
+    .footer-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+
+    /* Small screens */
+    @media (max-width:800px){
+      .hero-inner{flex-direction:column}
+      .layout{flex-direction:column}
+      nav.main-nav ul{flex-wrap:wrap}
+      .cards .card{flex-basis:100%}
+      .aside{order:2}
+    }
+
+    /* Tiny touches: utility */
+    .muted{color:var(--muted);font-size:.95rem}
+    .btn{display:inline-block;padding:.5rem .8rem;border-radius:8px;background:var(--accent);color:#fff;font-weight:600}
+    .meta{font-size:.9rem;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="site">
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="logo" aria-hidden>SF</div>
+          <div>
+            <strong>SemanticFlex</strong>
+            <div class="muted" style="font-size:.85rem">Clean HTML5 + Flexbox</div>
+          </div>
+        </div>
+
+        <nav class="main-nav" role="navigation" aria-label="Primary">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1 id="hero-title">Semantic HTML5 layout using Flexbox</h1>
+          <p class="muted">A simple and accessible example showing how to structure a page with semantic tags (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code>) and align elements using Flexbox.</p>
+          <p class="hero-cta"><a class="btn" href="#main">See Examples</a></p>
+        </div>
+        <div class="hero-media" aria-hidden>
+          <!-- Decorative SVG placeholder -->
+          <svg width="160" height="110" viewBox="0 0 160 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="160" height="110" rx="12" fill="#e8f3ff"/>
+            <circle cx="80" cy="55" r="28" fill="#cfe9ff"/>
+            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="12" fill="#1155bb">Flexbox</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <main id="main" class="site-main" role="main">
+      <div class="layout">
+        <div class="content">
+
+          <section aria-labelledby="features" id="features">
+            <h2 id="features">Features</h2>
+            <div class="cards">
+              <article class="card" aria-labelledby="f1">
+                <h3 id="f1">Semantic Structure</h3>
+                <p class="muted">Use HTML5 tags to communicate meaning to browsers and assistive tech. This example uses header, nav, main, section, article, aside and footer.</p>
+              </article>
+
+              <article class="card" aria-labelledby="f2">
+                <h3 id="f2">Flexible Layout</h3>
+                <p class="muted">Flexbox makes it easy to align and distribute space among items in a container — perfect for responsive layouts.</p>
+              </article>
+
+              <article class="card" aria-labelledby="f3">
+                <h3 id="f3">Responsive Ready</h3>
+                <p class="muted">The layout adapts naturally: multi-column on wide screens and stacked on small screens using simple media queries.</p>
+              </article>
+
+              <article class="card" aria-labelledby="f4">
+                <h3 id="f4">Accessible</h3>
+                <p class="muted">Skip links, clear landmarks and focus styles help keyboard and screen-reader users navigate quickly.</p>
+              </article>
+            </div>
+          </section>
+
+          <section aria-labelledby="blog" id="blog">
+            <h2 id="blog">Latest Posts</h2>
+
+            <article class="card" aria-labelledby="post1">
+              <h3 id="post1">Understanding Flexbox: The Essentials</h3>
+              <p class="meta">By Admin • Oct 30, 2025</p>
+              <p class="muted">A concise guide to the most useful Flexbox properties: <code>display:flex</code>, <code>flex-direction</code>, <code>justify-content</code>, and <code>align-items</code>.</p>
+              <p><a href="#">Read more →</a></p>
+            </article>
+
+            <article class="card" aria-labelledby="post2">
+              <h3 id="post2">Structuring Content Semantically</h3>
+              <p class="meta">By Sneha • Oct 28, 2025</p>
+              <p class="muted">Why semantics matter: SEO, accessibility and maintainability benefit from meaningful HTML tags.</p>
+              <p><a href="#">Read more →</a></p>
+            </article>
+
+          </section>
+
+        </div>
+
+        <aside class="aside" role="complementary" aria-labelledby="aside-title">
+          <div class="card">
+            <h3 id="aside-title">About</h3>
+            <p class="muted">This sidebar demonstrates an <code>&lt;aside&gt;</code> used for related information, widgets or links. It sits alongside the main content using Flexbox.</p>
+          </div>
+
+          <div class="card" style="margin-top:1rem">
+            <h3>Quick Links</h3>
+            <ul style="margin:0;padding-left:1.1rem">
+              <li><a href="#features">Features</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <div>&copy; 2025 SemanticFlex — Built with &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;aside&gt; and Flexbox.</div>
+        <div class="muted">Made for learning • <a href="#contact">Contact</a></div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

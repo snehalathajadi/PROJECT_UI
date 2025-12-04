@@ -1,0 +1,12 @@
+.WhatsApp {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+     animation: spin 5s linear infinite;
+}
+@keyframes spin{
+      from {transform: rotate(0deg);}
+      to{transform: rotate(360deg);}
+}
+
+

@@ -1,0 +1,66 @@
+ @font-face {
+  font-family: 'AutumnCrush';
+  src: url('C:/Users/Jadi/AppData/Local/Microsoft/Windows/Fonts/Autumn%20Crush.ttf') format('truetype');
+}
+
+
+    body {
+      font-family: 'AutumnCrush', sans-serif;
+      background-color:rgb(219, 10, 10)
+      (44, 6, 6);
+      color: red;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 40px;
+      text-shadow: 2px 2px 5px white;
+    }
+
+    .image-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .image-container img {
+      width: 500px;
+      height: 400px;
+      border: 5px solid rgb(206, 173, 173);
+      border-radius: 10px;
+    }
+
+    .text-on-image {
+      position: absolute;
+      top: 50%;              /* center vertically */
+      left: 50%;             /* center horizontally */
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 30px;
+      text-shadow: 2px 2px 10px rgb(116, 68, 68);
+      font-weight: bold;
+      font-family: AutumnCrush;
+    }
+    
+    body{
+      margin: 0;
+      height: 100vh;
+
+      background-image: url('/image.jpg');
+       background-image: url('https://touradvisorhub.com/wp-content/uploads/2024/07/bogotha-waterfalls.jpg');
+      background-repeat: no repeat;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .h1{
+      text-align: center;
+      color:red;
+      font-size: 40px;
+      padding-top: 200px;
+    }
+    div{
+      background-color: rgb(185, 120, 34);
+      opacity: 0.3;
+    }
+    
+  
